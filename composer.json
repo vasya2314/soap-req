@@ -1,0 +1,17 @@
+{
+  "version": "2.8.3",
+  "name": "gs/zvezda-lib",
+  "autoload": {
+    "psr-4": {
+      "GS\\Lib\\": "app"
+    }
+  },
+  "require": {
+    "larapack/dd": "1.*",
+    "nesbot/carbon": "^3.9",
+    "ext-simplexml": "*",
+    "ext-soap": "*",
+    "vlucas/phpdotenv": "^5.6",
+    "guzzlehttp/guzzle": "^7.10"
+  }
+}
